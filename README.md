@@ -2,4 +2,4 @@
 ## Concept
 ## 1. Workflow
 
-To create a Github actions workflow you nedd a folder called
+To create a Github actions workflow you nedd a folder called .github/workflows
