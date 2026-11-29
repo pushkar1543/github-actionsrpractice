@@ -26,14 +26,3 @@ jobs:
     steps:
       - name: Deploying on the machine
         run: echo "deploying the code"
-
-
-
-
-
-
-
-
-  
-  deploy:
-  
