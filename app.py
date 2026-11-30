@@ -1,6 +1,6 @@
 name = "Pushkar"
 age = 22
-city = "Pune"
+city = "Pune
 education = "B.Tech
 skills = "Python, Docker, Kubernetes, GitHub Actions"
 
