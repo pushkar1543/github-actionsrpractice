@@ -1,5 +1,12 @@
-def subtract(a, b)
-    return a - b
+name = "Pushkar"
+age = 22
+city = "Pune"
+education = "B.Tech"
+skills = "Python, Docker, Kubernetes, GitHub Actions"
 
-print(subtract(10, 4)    
-print(subtract(5, 9))     
+print("Hello!")
+print("My name is", name)
+print("I am", age, "years old.")
+print("I live in", city)
+print("My education:", education)
+print("My skills:",  
