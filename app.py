@@ -9,4 +9,4 @@ print("My name is", name)
 print("I am", age, "years old.")
 print("I live in", city)
 print("My education:", education)
-print("My skills:",  
+print("My skills:" 
